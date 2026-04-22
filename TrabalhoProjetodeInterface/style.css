@@ -1,0 +1,76 @@
+.bodyindex {
+    background-color: rgb(240, 227, 209);
+    text-align: left;
+    margin: 10px auto;
+    width: 95%; 
+    padding: 10px; 
+}
+h2, h1, h3, h4, h5 {
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+.imagemcentro{
+    width: 100%;
+    height: auto;
+}
+.imagemcentro{
+    width: 100%;
+    height: auto;
+}
+.imagempequena{
+    width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.video{
+    width: 100%;
+    height: auto;
+}
+
+.menu {
+    list-style: none;
+    border: 2px solid black;
+    float: left;
+}
+.menu li {
+    position: relative;
+    float: left;
+    border-right: 2px solid;
+}
+.menu li a {
+    color: rgb(32, 26, 17);
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+.menu li a:hover {
+    background: rgb(206, 171, 123);
+    color: rgb(0, 0, 0);
+    text-shadow: 0px 0px 5px black;
+}
+.menu li ul {
+    position: absolute;
+    top: 25px;
+    left: 0px;
+    background-color: rgb(240, 227, 209);
+    display: none;
+}
+.menu li:hover ul {
+    display: block;
+}
+.menu li ul li {
+    border: 1px solid rgb(240, 227, 209);
+    display: block;
+    width: 100px;
+}
+.imagens {
+    display: flex;         
+    justify-content: center;
+    gap: 20px;             
+}
+
+.imagens img {
+    width: 300px;          
+    height: auto;
+}
